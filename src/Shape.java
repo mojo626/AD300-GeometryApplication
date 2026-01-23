@@ -2,9 +2,9 @@ package src;
 
 public abstract class Shape {
 
-    public abstract void calculateArea();
+    public abstract float calculateArea();
 
-    public abstract void calculatePerimeter();
+    public abstract float calculatePerimeter();
 
     public String getName() {
         return "";
